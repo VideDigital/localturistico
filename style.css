@@ -3,6 +3,12 @@
   padding: auto;
 }
 
+main {
+  width: 90%;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
 :root {
   font-family: "Google Sans", sans-serif;
 }
@@ -32,7 +38,7 @@ h3 {
 }
 
 section {
-  margin: 88px 80px 137px;
+  margin: 88px 0px 88px;
 }
 
 h1 {
@@ -100,4 +106,8 @@ img {
     
     footer img {
   vertical-align:middle ;
+    }
+
+    footer {
+      margin-bottom: 48px;
     }
